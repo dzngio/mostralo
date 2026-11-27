@@ -185,6 +185,72 @@ button{font:inherit;color:inherit}
 .iggrid i{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:#121212}
 .iggrid img{width:100%;height:100%;object-fit:cover;display:block}
 .iggrid .rl{position:absolute;top:10px;right:10px;width:24px;height:24px;color:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+/* Historias (Adobe · 9Z) */
+.tw{width:960px;flex:none;background:#000;color:#E7E9EA;border:1px solid #2F3336;border-radius:28px;padding:40px 44px 36px;font-family:var(--sans);letter-spacing:-.01em}
+.tw-post{display:flex;gap:26px}
+.tw-col{display:flex;flex-direction:column;align-items:center;flex:none}
+.tw-av{width:96px;height:96px;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:#fff}
+.tw-adobe{background:#FA0F00}.tw-adobe svg{width:48px;height:42px}
+.tw-thread{flex:1;width:4px;margin-top:10px;background:#333639;border-radius:2px}
+.tw-body{flex:1;display:flex;flex-direction:column;min-width:0}
+.tw-head{display:flex;gap:14px;align-items:baseline;font-size:34px;margin:0 0 6px}.tw-head b{font-weight:700}.tw-head span{color:#71767B;font-size:30px}
+.tw-user{font-size:30px;color:#71767B}
+.tw-text{font-size:40px;line-height:1.3}
+.tw-emo{display:inline-block;width:.8em;height:.72em;margin-left:.2em;color:#A991F7;vertical-align:-.05em}
+.tw-acts{display:flex;justify-content:space-between;margin-top:26px;color:#71767B;font-size:28px;max-width:640px}
+.tw-acts>span{display:flex;align-items:center;gap:12px}.tw-acts svg{width:32px;height:32px}
+.tw-acts .liked{color:#F91880}
+.tw-reply{margin-top:22px}
+.tw-full{padding-top:20px}
+.tw-to{font-size:28px;color:#71767B}.tw-to span{color:#1D9BF0}
+.tw-big{font-size:52px;line-height:1.2;margin-top:18px}
+.tw-meta{font-size:26px;color:#71767B;margin-top:18px;padding-bottom:18px;border-bottom:1px solid #2F3336}
+.tw-likes{font-size:28px;color:#71767B;padding-top:18px}.tw-likes b{color:#E7E9EA}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.on{opacity:1;transform:none}
+.tw-reply.reveal:not(.on){max-height:0;overflow:hidden;margin:0}
+.tw-reply{max-height:900px}
+.reveal-btn{all:unset;cursor:pointer;align-self:flex-start;display:flex;gap:18px;align-items:center;padding:22px 34px;background:var(--red);color:var(--paper);font:700 36px/1 var(--sans);letter-spacing:-.02em}
+.reveal-btn:hover{background:var(--paper);color:var(--ink)}
+.reveal-btn:focus-visible{outline:4px solid var(--paper);outline-offset:6px}
+.reveal-btn[disabled]{opacity:.35;cursor:default}
+.clips{display:flex;flex-direction:column}
+.clips button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:18px 0;border-top:1px solid rgba(238,237,232,.3);color:var(--paper)}
+.clips button:last-child{border-bottom:1px solid rgba(238,237,232,.3)}
+.clips button b{font:700 48px/1.05 var(--sans);letter-spacing:-.035em}
+.clips button:hover b,.clips button.on b{color:var(--red)}
+.clips button:focus-visible{outline:3px solid var(--paper);outline-offset:4px}
+.fk-quote{margin:0;border-top:1px solid rgba(238,237,232,.3);padding-top:24px;display:flex;flex-direction:column;gap:22px}
+.fk-quote p{font:700 54px/1.08 var(--sans);letter-spacing:-.035em;color:var(--paper)}
+.fk-quote footer{display:flex;justify-content:space-between}
+.ytbox{flex:1;align-self:center;aspect-ratio:16/9;background:#000;display:grid;place-items:center;color:#8a8a8a;overflow:hidden}
+.ytbox iframe,.ytbox video{width:100%;height:100%;border:0;display:block;background:#000}
+.yt-fallback{display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center;padding:40px}
+/* Guía práctica (pasiones) */
+.gp{flex:1;min-height:0;display:flex;flex-direction:column;gap:24px}
+.gp-row{flex:1;min-height:0;display:grid;grid-template-columns:440px minmax(0,1fr);gap:24px;align-items:stretch}
+.gp-marq{min-width:0;min-height:0;overflow:hidden;margin-right:-64px}
+.gp-track{display:flex;gap:20px;height:100%;width:max-content;animation:marq 60s linear infinite}
+.gp-track.der{animation-direction:reverse}
+.gp-marq:hover .gp-track{animation-play-state:paused}
+.gp-track img{height:100%;width:auto;display:block;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.gp-track img:hover{transform:scale(1.04) rotate(-1deg)}
+.gp-eq{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;align-self:center;font-weight:800;letter-spacing:-.05em;font-size:84px;line-height:.9}
+.gp-eq i{font-style:normal;color:var(--red)}.gp-eq b{color:var(--red)}
+.gp-img{margin:0;min-height:0;overflow:hidden;background:#ddd}
+.gp-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.gp-img:hover img{transform:scale(1.05)}
+.gp-formula{font-size:210px;line-height:.9;letter-spacing:-.06em}
+.gp-blank{display:inline-block;width:6.2ch;height:.07em;background:var(--ink);vertical-align:baseline}
+/* Mockup del posteo con el público */
+.post-mock{width:620px;flex:none;background:#fff;color:#0D0D0D;font-family:var(--sans);box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+.post-top{display:flex;align-items:center;gap:14px;padding:18px 22px;font-size:24px}
+.post-top img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #eee}
+.post-top span{color:#737373;font-size:20px;margin-left:auto}
+.post-img{position:relative;height:620px;background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.05) 18px 19px),#1d1d1d;display:flex;flex-direction:column;justify-content:space-between;padding:34px}
+.post-text{color:#fff;font-weight:800;font-size:50px;line-height:1;letter-spacing:-.04em;max-width:520px}
+.post-ph{color:#9a9a9a}
+.post-cap{padding:18px 22px 24px;font-size:22px;line-height:1.35}
 /* Órbita de trabajos (2.2): anillo con profundidad, se frena al pasar el mouse */
 .orbit{flex:1;align-self:stretch;position:relative;min-width:0;perspective:1700px;perspective-origin:55% 45%;transform-style:preserve-3d}
 .orb{position:absolute;left:50%;top:50%;width:225px;will-change:transform}
@@ -583,6 +649,105 @@ body.editing [contenteditable="true"]{outline:1px dashed rgba(237,28,36,.7);outl
   </div>
 </section>
 
+<!-- H1 · HISTORIA ADOBE — 1/3 planteo -->
+<section class="slide ink" data-title="Historia 01 · Un tweet" data-n="(Historia 01)" data-k="Adobe" data-sec="Lo que pasa cuando mostrás">
+  <div class="pad" style="justify-content:space-between">
+    <p class="m tr" data-a="rise" data-d=".1">↘ Te cuento algo que me pasó</p>
+    <div>
+      <p class="d" data-a="lines" data-d=".2" style="font-size:250px;line-height:.86;letter-spacing:-.06em">Mayo, 2021.</p>
+      <p class="d tr" data-a="rise" data-d=".7" style="font-size:250px;line-height:.86;letter-spacing:-.06em">Un tweet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- H1 · HISTORIA ADOBE — 2/3 el tweet (recreado) + predicción del público -->
+<section class="slide ink" data-title="Historia 01 · El tweet" data-n="(Historia 01)" data-k="El tweet" data-sec="Lo que pasa cuando mostrás">
+  <div class="pad" style="flex-direction:row;gap:72px;align-items:center">
+    <div class="tw" data-a="rise" data-d=".15">
+      <div class="tw-post">
+        <div class="tw-col"><img class="tw-av" src="img/ig2026/dzn-avatar.jpg" alt=""><span class="tw-thread reveal"></span></div>
+        <div class="tw-body">
+          <p class="tw-head"><b>Gio</b><span>@dzn_gio · may. 2021</span></p>
+          <p class="tw-text">Uno de mis sueños es que algún día una marca confié en mi y me sponsorice. Espero lograrlo pronto.<svg class="tw-emo" viewBox="0 0 24 22" aria-hidden="true"><use href="#heart"/></svg></p>
+          <div class="tw-acts"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a5 5 0 0 1 0 10h-5l-5 5v-5a5 5 0 0 1 0-10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>12</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V7a2 2 0 0 1 2-2h11l-3-3M20 15v2a2 2 0 0 1-2 2H7l3 3M17 5l3 3-3 3M7 19l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>2</span><span class="liked"><svg viewBox="0 0 24 22" aria-hidden="true"><use href="#heart"/></svg><span data-a="count" data-to="70" data-d=".9">70</span></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4" stroke="currentColor" stroke-width="1.8"/></svg></span></div>
+        </div>
+      </div>
+      <div class="tw-reply reveal" id="tw-adobe">
+        <div class="tw-post" style="padding-bottom:0">
+          <div class="tw-col"><span class="tw-av tw-adobe"><svg viewBox="0 0 30 26" aria-hidden="true"><path fill="#fff" d="M11.2 0H0v26zM18.8 0H30v26zM15 9.6 22.2 26h-4.7l-2.1-5.3h-5.2z"/></svg></span></div>
+          <div class="tw-body" style="justify-content:center"><p class="tw-head" style="margin:0"><b>Adobe Latinoamerica</b></p><p class="tw-user">@AdobeLat</p></div>
+        </div>
+        <div class="tw-full">
+          <p class="tw-to">En respuesta a <span>@dzn_gio</span></p>
+          <p class="tw-big">Hola, por favor envíanos un DM, quedamos al tanto.</p>
+          <p class="tw-meta">10:51 · 03 may. 21 · Twitter Web App</p>
+          <p class="tw-likes"><b>3</b> Me gusta</p>
+        </div>
+      </div>
+    </div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:36px" data-a="rise" data-d=".5">
+      <p class="m tr">Antes de seguir</p>
+      <h2 class="d" style="font-size:110px">¿Qué creen que pasó?</h2>
+      <p class="body o75" style="max-width:600px">Levanten la mano: ¿alguien respondió? ¿Nadie? ¿Una marca?</p>
+      <button class="reveal-btn" data-reveal="#tw-adobe">Ver la respuesta <span>↓</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- H1 · HISTORIA ADOBE — 3/3 resultado y aprendizaje -->
+<section class="slide red" data-title="Historia 01 · Si no lo decís" data-n="(Historia 01)" data-k="Lo que pasó" data-sec="Lo que pasa cuando mostrás">
+  <div class="pad" style="flex-direction:row;gap:80px;align-items:flex-end">
+    <div style="flex:1;display:flex;flex-direction:column;gap:40px">
+      <h1 class="d" data-a="lines" data-d=".15" style="font-size:150px">Si no lo decís, <span class="tp">nadie se entera.</span></h1>
+      <p class="body" data-a="rise" data-d=".6" style="max-width:820px;font-size:44px">Ese tweet de 19 palabras terminó en mi primera colaboración con Adobe.</p>
+    </div>
+    <figure data-a="clipup" data-d=".35" style="margin:0;width:560px;flex:none;display:flex;flex-direction:column;gap:14px">
+      <img src="img/alta/s16-adobe-colaboracion.jpg" alt="Colaboración de Gio con Adobe" style="display:block;width:560px;height:560px;object-fit:cover">
+      <figcaption class="m" style="display:flex;justify-content:space-between"><span>Colaboración</span><span>Adobe Latinoamérica</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- H2 · HISTORIA 9Z — 1/3 planteo -->
+<section class="slide paper" data-title="Historia 02 · Un concurso" data-n="(Historia 02)" data-k="9z Team" data-sec="Lo que pasa cuando mostrás">
+  <div class="pad" style="flex-direction:row;gap:72px;align-items:flex-end">
+    <div style="flex:1;display:flex;flex-direction:column;gap:40px">
+      <p class="m tr" data-a="rise" data-d=".1">↘ Otra historia</p>
+      <h1 class="d" data-a="lines" data-d=".2" style="font-size:150px">Un concurso de <span class="tr">camisetas.</span></h1>
+      <p class="body" data-a="rise" data-d=".6" style="max-width:820px">9z Team, uno de los clubes de esports más conocidos de Argentina, abrió un concurso de diseño. Con un grupo de amigos diseñadores nos anotamos.</p>
+    </div>
+    <figure data-a="clipup" data-d=".35" style="margin:0;width:700px;flex:none;display:flex;flex-direction:column;gap:14px">
+      <img src="img/historias/9z-camiseta.webp" alt="Propuesta de camiseta de Gio para 9z Team" style="display:block;width:700px;height:700px;object-fit:cover">
+      <figcaption class="m" style="display:flex;justify-content:space-between"><span>Mi propuesta</span><span>Concurso 9z Team</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- H2 · HISTORIA 9Z — 2/3 Frankkaster habla de mi laburo (fragmento 4:02–4:15 del video, con audio, autoplay) -->
+<section class="slide ink" data-title="Historia 02 · Frankkaster" data-n="(Historia 02)" data-k="El stream" data-sec="Lo que pasa cuando mostrás">
+  <div class="pad" style="flex-direction:row;gap:64px;align-items:stretch">
+    <div style="width:640px;flex:none;display:flex;flex-direction:column;justify-content:space-between">
+      <div>
+        <h1 class="d" data-a="lines" data-d=".15" style="font-size:104px">Y en pleno stream, apareció <span class="tr">Frankkaster.</span></h1>
+        <p class="body o75" data-a="rise" data-d=".5" style="margin-top:28px">El dueño de 9z entró a nuestro Discord a mirar los diseños.</p>
+      </div>
+      <blockquote class="fk-quote" data-a="rise" data-d=".8">
+        <p>“Presten atención al laburo de Gio. Mirá el detalle… esto está listo para imprimir.”</p>
+        <footer class="m"><span>Frankkaster · 9z Team</span><span class="tr">Stream, 2020</span></footer>
+      </blockquote>
+    </div>
+    <div class="ytbox" data-auto="242,255" data-video="img/historias/frank-gio.mp4" data-a="fade" data-d=".2"><p class="m">Cargando el fragmento…</p></div>
+  </div>
+</section>
+
+<!-- H2 · HISTORIA 9Z — 3/3 aprendizaje -->
+<section class="slide red" data-title="Historia 02 · Vidriera" data-n="(Historia 02)" data-k="Lo que aprendí" data-sec="Lo que pasa cuando mostrás">
+  <div class="pad" style="justify-content:flex-end;gap:44px">
+    <h1 class="d" data-a="lines" data-d=".15" style="font-size:200px">Cada concurso es <span class="tp">una vidriera.</span></h1>
+    <p class="body" data-a="rise" data-d=".6" style="max-width:1100px;font-size:46px">No sabés quién está mirando. Esa noche, el dueño del club estaba mirando mi laburo.</p>
+  </div>
+</section>
+
 <!-- 2.4 PARA ARTISTAS — hover destaca una pieza -->
 <section class="slide paper" data-title="Lo que hice para artistas" data-n="(2.4)" data-k="Para otros">
   <div class="pad" style="gap:40px">
@@ -706,6 +871,49 @@ body.editing [contenteditable="true"]{outline:1px dashed rgba(237,28,36,.7);outl
   </div>
 </section>
 
+<!-- GUÍA PRÁCTICA 1/3 — pregunta al público -->
+<section class="slide ink" data-title="Guía · ¿Qué te gusta?" data-n="(Guía práctica)" data-k="01 · Tus pasiones" data-sec="Cómo mostrar">
+  <div class="pad" style="justify-content:space-between">
+    <p class="m tr" data-a="rise" data-d=".1">Guía práctica · Para arrancar sin trabarte</p>
+    <div>
+      <h1 class="d" data-a="lines" data-d=".2" style="font-size:180px">¿Qué te gusta además <span class="tr">del diseño?</span></h1>
+      <p class="body o75" data-a="rise" data-d=".7" style="margin-top:36px;font-size:44px">Cine, música, fútbol, videojuegos, autos, cocina… Díganlo en voz alta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GUÍA PRÁCTICA 2/3 — mi ejemplo: diseño + cine / diseño + música -->
+<section class="slide paper" data-title="Guía · Diseño + lo que te gusta" data-n="(Guía práctica)" data-k="02 · Unilas" data-sec="Cómo mostrar">
+  <div class="pad" style="gap:36px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:48px">
+      <h1 class="d" data-a="lines" data-d=".15" style="font-size:112px">Uní tus pasiones.<br><span class="tr">El resultado se potencia.</span></h1>
+      <p class="m" data-a="rise" data-d=".5" style="max-width:360px;text-align:right">Mi caso: piezas ficticias para películas y artistas que me gustan. Nadie me las pidió.</p>
+    </div>
+    <div class="gp" data-a="stagger" data-d=".45">
+      <div class="gp-row">
+        <p class="gp-eq"><span>Diseño</span><i>+</i><b>Cine</b></p>
+        <div class="gp-marq"><div class="gp-track izq"><img src="img/alta/s18-imagen-15.jpg" alt="Póster ficticio de Taxi Driver"><img src="img/alta/s18-imagen-14.jpg" alt="Póster ficticio de Poor Things"><img src="img/alta/s18-odyssey-poster-a3-final.jpg" alt="Póster ficticio de The Odyssey"><img src="img/alta/s18-imagen-15.jpg" alt=""><img src="img/alta/s18-imagen-14.jpg" alt=""><img src="img/alta/s18-odyssey-poster-a3-final.jpg" alt=""><img src="img/alta/s18-imagen-15.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-imagen-14.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-odyssey-poster-a3-final.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-imagen-15.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-imagen-14.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-odyssey-poster-a3-final.jpg" alt="" aria-hidden="true"></div></div>
+      </div>
+      <div class="gp-row">
+        <p class="gp-eq"><span>Diseño</span><i>+</i><b>Música</b></p>
+        <div class="gp-marq"><div class="gp-track der"><img src="img/alta/s18-imagen-11.jpg" alt="Pieza ficticia para YSY A"><img src="img/alta/s18-5202-duki-post-9.jpg" alt="Pieza ficticia para Duki"><img src="img/alta/s18-imagen-18.jpg" alt="Pieza ficticia para Frank Ocean"><img src="img/alta/s18-imagen-1.jpg" alt="Pieza ficticia para Dillom"><img src="img/alta/s18-imagen-16.jpg" alt="Pieza ficticia de música"><img src="img/alta/s18-feid-bootleg-post-1.jpg" alt="Pieza ficticia para Feid"><img src="img/alta/s18-imagen-11.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-5202-duki-post-9.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-imagen-18.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-imagen-1.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-imagen-16.jpg" alt="" aria-hidden="true"><img src="img/alta/s18-feid-bootleg-post-1.jpg" alt="" aria-hidden="true"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUÍA PRÁCTICA 3/3 — la fórmula para que la completen -->
+<section class="slide red" data-title="Guía · Tu fórmula" data-n="(Guía práctica)" data-k="03 · Tu fórmula" data-sec="Cómo mostrar">
+  <div class="pad" style="justify-content:space-between">
+    <p class="m" data-a="rise" data-d=".1">Completala vos</p>
+    <div>
+      <p class="d gp-formula" data-a="up" data-d=".2" style="white-space:nowrap">Diseño + <span class="gp-blank"></span></p>
+      <p class="d gp-formula tp" data-a="up" data-d=".4" style="white-space:nowrap">= tu contenido.</p>
+      <p class="body" data-a="rise" data-d=".7" style="margin-top:40px;font-size:44px;white-space:nowrap">Lo que hacés por gusto se nota. Y eso es lo que te hace distinto.</p>
+    </div>
+  </div>
+</section>
+
 <!-- 3.3 LA REGLA — Perfección tachada / Constancia en pila -->
 <section class="slide paper" data-title="Constancia > perfección" data-n="(3.3)" data-k="La regla">
   <div class="pad" style="justify-content:flex-end;gap:0">
@@ -804,6 +1012,25 @@ body.editing [contenteditable="true"]{outline:1px dashed rgba(237,28,36,.7);outl
     <div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(238,237,232,.35);padding-top:24px">
       <p class="d" data-a="rise" data-d=".6" style="font-size:130px">@dzn_gio</p>
       <p class="d tr" data-a="rise" data-d=".75" style="font-size:84px">#LiberaTuTalento</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4.4b YO TAMBIÉN LO MUESTRO — foto con el público para el posteo de hoy -->
+<section class="slide red" data-title="Yo arranco hoy · foto" data-n="(4.4)" data-k="Yo también" data-sec="Tu turno">
+  <div class="pad" style="flex-direction:row;gap:96px;align-items:center">
+    <div style="flex:1;display:flex;flex-direction:column;gap:40px">
+      <p class="m" data-a="rise" data-d=".1">Predico con el ejemplo</p>
+      <h1 class="d" data-a="lines" data-d=".2" style="font-size:150px">Yo arranco hoy. <span class="tp">Con ustedes.</span></h1>
+      <p class="body" data-a="rise" data-d=".6" style="font-size:42px;max-width:860px">Esta charla también la voy a mostrar. Una foto, un texto arriba y listo. Miren para acá.</p>
+    </div>
+    <div class="post-mock" data-a="pop" data-d=".5">
+      <div class="post-top"><img src="img/ig2026/dzn-avatar.jpg" alt=""><b>dzn_gio</b><span>La Metro · Córdoba</span></div>
+      <div class="post-img">
+        <p class="post-text">Hoy charlamos de mostrar lo que hacemos. Así que acá está.</p>
+        <p class="m post-ph">[La foto que sacamos ahora]</p>
+      </div>
+      <div class="post-cap"><b>dzn_gio</b> Gracias La Metro. Ahora les toca a ustedes: los leo antes del domingo.</div>
     </div>
   </div>
 </section>
@@ -1003,12 +1230,53 @@ body.editing [contenteditable="true"]{outline:1px dashed rgba(237,28,36,.7);outl
     if(location.hash!=='#'+(n+1)) history.replaceState(null,'','#'+(n+1));
     markOverview();
   }
+
+  /* --- Historias: revelar la respuesta y recortes de YouTube --- */
+  const YT='aIPNrFoDvTU';
+  document.querySelectorAll('[data-reveal]').forEach(b=>b.addEventListener('click',e=>{
+    e.stopPropagation(); const sec=b.closest('section');
+    sec.querySelectorAll(b.dataset.reveal+', .tw-thread.reveal').forEach(x=>x.classList.add('on')); b.disabled=true;
+  }));
+  document.querySelectorAll('[data-clip]').forEach(b=>b.addEventListener('click',e=>{
+    e.stopPropagation(); const sec=b.closest('section'), box=sec.querySelector('.ytbox'); const [st,en]=b.dataset.clip.split(',');
+    sec.querySelectorAll('[data-clip]').forEach(x=>x.classList.toggle('on',x===b));
+    box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+YT+'?start='+st+'&end='+en+'&autoplay=1&rel=0&modestbranding=1&playsinline=1" title="Recorte del video del concurso de 9z" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  }));
+  /* Video de la slide 22: primero el recorte local (sin internet ni YouTube);
+     si no existe, el embed de YouTube con referrer (evita el error 153);
+     abierto como archivo (file://) YouTube no funciona: se ofrece abrirlo en YouTube */
+  function ytEmbed(box,st,en){
+    if(location.protocol==='file:'){
+      box.innerHTML='<div class="yt-fallback"><p class="m">El video necesita abrir la presentación desde la web o un servidor.</p><a class="reveal-btn" href="https://youtu.be/'+YT+'?t='+st+'" target="_blank" rel="noopener">Ver el fragmento en YouTube ↗</a></div>';
+      return;
+    }
+    box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+YT+'?start='+st+'&end='+en+'&autoplay=1&rel=0&modestbranding=1&playsinline=1&controls=1&cc_load_policy=0&iv_load_policy=3&origin='+encodeURIComponent(location.origin)+'" title="Frankkaster habla del laburo de Gio en el stream del concurso de 9z" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  }
+  function autoClip(sec){
+    if(!sec) return;
+    sec.querySelectorAll('.ytbox[data-auto]').forEach(box=>{
+      const [st,en]=box.dataset.auto.split(',');
+      if(!box.dataset.video){ ytEmbed(box,st,en); return; }
+      const v=document.createElement('video');
+      v.src=box.dataset.video; v.autoplay=true; v.playsInline=true; v.controls=true; v.preload='auto';
+      v.onerror=()=>{ if(box.contains(v)) ytEmbed(box,st,en); };
+      box.innerHTML=''; box.appendChild(v);
+      const p=v.play(); if(p&&p.catch) p.catch(()=>{});
+    });
+  }
+  function resetInteractive(sec){
+    if(!sec) return;
+    sec.querySelectorAll('.reveal.on').forEach(x=>x.classList.remove('on'));
+    sec.querySelectorAll('[data-reveal]').forEach(b=>b.disabled=false);
+    sec.querySelectorAll('[data-clip].on').forEach(b=>b.classList.remove('on'));
+    sec.querySelectorAll('.ytbox').forEach(x=>{ if(x.querySelector('iframe,video,.yt-fallback')) x.innerHTML='<p class="m">'+(x.dataset.auto?'Cargando el fragmento…':'Elegí un momento ←')+'</p>'; });
+  }
   function go(n,dir){
     n=Math.max(0,Math.min(N-1,n));
     if(n===cur) return;
     if(dir==null) dir=n>cur?1:-1;
     const prev=slides[cur], nx=slides[n];
-    cleanup(prev); show(n); if(!editing) build(nx);
+    resetInteractive(prev); cleanup(prev); show(n); if(!editing) build(nx); autoClip(nx);
     /* Seguro: si el reloj de animación se frena (pestaña en segundo plano), mostrar el estado final */
     if(G){ const f0=G.ticker.frame; setTimeout(()=>{ if(G.ticker.frame-f0<5&&tl) tl.progress(1) },1500); }
   }
