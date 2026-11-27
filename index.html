@@ -251,6 +251,13 @@ button{font:inherit;color:inherit}
 .post-text{color:#fff;font-weight:800;font-size:50px;line-height:1;letter-spacing:-.04em;max-width:520px}
 .post-ph{color:#9a9a9a}
 .post-cap{padding:18px 22px 24px;font-size:22px;line-height:1.35}
+/* Manifiesto (Kleon) */
+.mf{list-style:none;margin:0;padding:0;flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));grid-auto-flow:column;column-gap:72px}
+.mf li{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:center;border-top:1px solid rgba(13,13,13,.25)}
+.mf li:nth-child(5),.mf li:nth-child(10){border-bottom:1px solid rgba(13,13,13,.25)}
+.mf-n{font:600 22px/1 var(--mono);color:var(--red)}
+.mf b{display:block;font:800 42px/1.02 var(--sans);letter-spacing:-.035em}
+.mf p{font:500 24px/1.22 var(--sans);letter-spacing:-.01em;margin-top:6px;color:#3a3a3a;text-wrap:balance}
 /* Órbita de trabajos (2.2): anillo con profundidad, se frena al pasar el mouse */
 .orbit{flex:1;align-self:stretch;position:relative;min-width:0;perspective:1700px;perspective-origin:55% 45%;transform-style:preserve-3d}
 .orb{position:absolute;left:50%;top:50%;width:225px;will-change:transform}
@@ -994,6 +1001,28 @@ body.editing [contenteditable="true"]{outline:1px dashed rgba(237,28,36,.7);outl
     <h2 class="d" style="font-size:98px;border-bottom:1px solid;padding:14px 0"><span class="sup tr">03.</span>Mostrá el proceso.</h2>
     <h2 class="d" style="font-size:98px;border-bottom:1px solid;padding:14px 0"><span class="sup tr">04.</span>Constancia antes que perfección.</h2>
     <h2 class="d tr" style="font-size:98px;padding:14px 0"><span class="sup">05.</span>Empezá esta semana.</h2>
+  </div>
+</section>
+
+<!-- 4.2b MANIFIESTO — 10 ideas para mostrar tu trabajo (basado en «Aprende a promocionar tu trabajo», Austin Kleon) -->
+<section class="slide paper" data-title="Manifiesto · Mostrá tu trabajo" data-n="(Manifiesto)" data-k="Para llevarte" data-sec="Tu turno">
+  <div class="pad" style="gap:44px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:48px">
+      <h1 class="d" data-a="lines" data-d=".15" style="font-size:100px">Mostrá tu trabajo. <span class="tr">10 ideas.</span></h1>
+      <p class="m" data-a="rise" data-d=".4" style="text-align:right;max-width:430px">Sacale una foto a esta placa ↘<br><span class="o75">Basado en «Aprende a promocionar tu trabajo», de Austin Kleon</span></p>
+    </div>
+    <ol class="mf" data-a="stagger" data-d=".45">
+        <li><span class="mf-n">01</span><div><b>No hace falta ser un genio.</b><p>Sumate a una comunidad y aportá. Aprendé en público, como amateur.</p></div></li>
+        <li><span class="mf-n">02</span><div><b>Mostrá el proceso, no solo el final.</b><p>Documentá todo: bocetos, pruebas, fotos del escritorio. El proceso desprolijo interesa.</p></div></li>
+        <li><span class="mf-n">03</span><div><b>Compartí algo chico cada día.</b><p>Antes de subir, el test: ¿es útil o interesante? Si dudás, guardalo un día.</p></div></li>
+        <li><span class="mf-n">04</span><div><b>Mostrá lo que te inspira.</b><p>Referencias, pelis, discos: dicen quién sos. Y nombrá siempre al autor.</p></div></li>
+        <li><span class="mf-n">05</span><div><b>Contá la historia.</b><p>Tu trabajo no habla solo. Explicá lo que hacés en dos frases, sin adjetivos.</p></div></li>
+        <li><span class="mf-n">06</span><div><b>Enseñá lo que sabés.</b><p>Compartir tus trucos no te quita nada. Te acerca a la gente.</p></div></li>
+        <li><span class="mf-n">07</span><div><b>No seas spam.</b><p>Si querés que te sigan, seguí y escuchá primero. Buscá a los tuyos.</p></div></li>
+        <li><span class="mf-n">08</span><div><b>Bancate las críticas.</b><p>Tu trabajo es lo que hacés, no lo que sos. A los trolls, ni cabida.</p></div></li>
+        <li><span class="mf-n">09</span><div><b>Vendete sin culpa.</b><p>Poné un precio justo, dejá claro cómo contratarte y guardá tus contactos.</p></div></li>
+        <li><span class="mf-n">10</span><div><b>No le aflojes.</b><p>Cuando terminás un proyecto, arrancá el siguiente. No abandones tu show.</p></div></li>
+    </ol>
   </div>
 </section>
 
